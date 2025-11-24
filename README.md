@@ -1,4 +1,4 @@
-# Unlogrotator
+# Unlogrotate
 
 A Python tool for recombining logs that have been rotated using `logrotate`.
 
@@ -72,7 +72,7 @@ Files with encoding errors are handled gracefully using UTF-8 with error replace
 Clone this repository:
 
 ```bash
-git clone https://github.com/travishorn/unlogrotator
+git clone https://github.com/travishorn/unlogrotate
 ```
 
 ## Usage
